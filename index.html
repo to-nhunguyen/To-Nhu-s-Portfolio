@@ -19,7 +19,7 @@
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; color-scheme: light; }
   body { margin: 0; background: var(--olive); padding: 14px; font-family: Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.55; }
-  .page { background: var(--cream); border: 2px solid var(--ink); padding: 1.25rem 1.5rem 2rem; overflow: hidden; position: relative; }
+  .page { background: var(--cream); border: 2px solid var(--ink); padding: 1.25rem 1.5rem 2rem; overflow: hidden; position: relative; max-width: 1000px; margin: 0 auto; }
 
   /* ---------- animations ---------- */
   @keyframes drop {
@@ -70,13 +70,13 @@
   .tag { --r: -4deg; position: absolute; right: -10px; bottom: -22px; background: #8c9a3e; color: #3b4210; padding: 0.5rem 1rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transform: rotate(var(--r)); border: 1px solid #5d6628; animation: wobble 3s ease-in-out 1.5s infinite; }
 
   section { margin-top: 3.5rem; }
-  .label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 0.6rem; }
+  .label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 0.6rem; text-align: center; }
 
-  .letter { --r: -1deg; background: var(--blue); max-width: 30rem; padding: 1.5rem 1.75rem; transform: rotate(var(--r)); box-shadow: 4px 6px 0 rgba(0,0,0,0.12); transition: translate 0.25s, scale 0.25s; }
+  .letter { --r: -1deg; background: var(--blue); max-width: 30rem; margin: 0 auto; padding: 1.5rem 1.75rem; transform: rotate(var(--r)); box-shadow: 4px 6px 0 rgba(0,0,0,0.12); transition: translate 0.25s, scale 0.25s; }
   .letter h2 { margin: 0 0 0.6rem; font-family: var(--script); font-weight: 400; font-size: 2.3rem; line-height: 1.05; }
   .letter p { margin: 0; font-size: 0.9rem; }
 
-  .sage { --r: 1.5deg; background: var(--sage); max-width: 28rem; margin-left: auto; padding: 1.5rem 1.75rem; transform: rotate(var(--r)); box-shadow: 4px 6px 0 rgba(0,0,0,0.12); transition: translate 0.25s, scale 0.25s; }
+  .sage { --r: 1.5deg; background: var(--sage); max-width: 28rem; margin: 0 auto; padding: 1.5rem 1.75rem; transform: rotate(var(--r)); box-shadow: 4px 6px 0 rgba(0,0,0,0.12); transition: translate 0.25s, scale 0.25s; }
   .sage h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
   .sage p { margin: 0; font-size: 0.9rem; }
 
@@ -109,7 +109,6 @@
     nav a, nav .right a { margin: 0 0.6rem; }
     nav .logo { order: -1; }
     .folder { grid-template-columns: 1fr; }
-    .sage { margin-left: 0; }
   }
 
   @media (prefers-reduced-motion: reduce) {
